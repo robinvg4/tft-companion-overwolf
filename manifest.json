@@ -1,0 +1,32 @@
+{
+  "manifest_version": 1,
+  "type": "WebApp",
+  "meta": {
+    "name": "Tactician’s Edge",
+    "author": "Robin",
+    "version": "0.9.1",
+    "minimum-overwolf-version": "0.202.0",
+    "description": "TFT coaching companion",
+    "icon": "assets/icon.png",
+    "icon_gray": "assets/icon_gray.png"
+  },
+  "permissions": ["GameInfo", "GameEvents"],
+  "data": {
+    "start_window": "background",
+    "game_targeting": { "type": "dedicated", "game_ids": [5426] },
+    "windows": {
+      "background": {
+        "file": "background/background.html",
+        "is_background_page": true,
+        "show_in_taskbar": false,
+        "size": { "width": 1, "height": 1 }
+      },
+      "desktop": {
+        "file": "desktop/desktop.html",
+        "show_in_taskbar": true,
+        "resizable": true,
+        "size": { "width": 1100, "height": 780 }
+      }
+    }
+  }
+}

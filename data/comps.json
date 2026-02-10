@@ -1,0 +1,16 @@
+﻿[
+  {
+    "id": "challenger_core",
+    "name": "Challenger Core",
+    "coreUnits": ["Yone"],
+    "tags": ["tempo", "midgame"],
+    "notes": "Generic challenger direction"
+  },
+  {
+    "id": "bruiser_frontline",
+    "name": "Bruiser Frontline",
+    "coreUnits": ["Jax"],
+    "tags": ["stable", "frontline"],
+    "notes": "Frontline direction"
+  }
+]

@@ -1,0 +1,4 @@
+﻿{
+  "Yone": { "cost": 3, "traits": ["Challenger"] },
+  "Jax": { "cost": 2, "traits": ["Bruiser"] }
+}

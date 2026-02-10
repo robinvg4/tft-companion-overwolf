@@ -1,0 +1,19 @@
+body {
+  margin: 0;
+  background: rgba(12, 12, 16, 0.88);
+  color: #fff;
+  font-family: system-ui, Arial, sans-serif;
+}
+
+#card { padding: 12px; }
+#header { display: flex; justify-content: space-between; align-items: center; }
+#brand { font-weight: 700; letter-spacing: 0.4px; }
+#status { opacity: 0.8; font-size: 12px; }
+
+#action { margin-top: 10px; font-size: 18px; font-weight: 700; }
+#details { margin-top: 6px; font-size: 13px; opacity: 0.95; white-space: pre-line; }
+
+#reasons { margin: 8px 0 0; padding-left: 18px; font-size: 12px; opacity: 0.9; }
+#reasons li { margin: 4px 0; }
+
+#footer { margin-top: 10px; font-size: 12px; opacity: 0.8; }

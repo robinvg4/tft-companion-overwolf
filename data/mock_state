@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Bruiser Kog",
+    "carry": "Kog'Maw",
+    "early": ["Illaoi", "Blitzcrank"],
+    "buy": [
+      "Buy Kog'Maw over all 1-costs",
+      "Replace Tristana with Kog at level 5"
+    ]
+  },
+  {
+    "name": "Invoker Karma",
+    "carry": "Karma",
+    "early": ["Lissandra", "Zyra"],
+    "buy": [
+      "Buy Karma if you have rods",
+      "Skip rerolling until level 7"
+    ]
+  }
+]

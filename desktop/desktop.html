@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-eval';">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tactician’s Edge</title>
+  <link rel="stylesheet" href="./desktop.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="top">
+      <div class="brand">
+        <div class="logo"></div>
+        <div>
+          <div class="name">TACTICIAN’S EDGE</div>
+          <div class="sub">Phase 1 • Shop / Economy Debug</div>
+        </div>
+      </div>
+      <div class="status" id="status">Waiting for data…</div>
+    </header>
+
+    <section class="grid">
+      <div class="card">
+        <div class="cardTitle">Round</div>
+        <div class="big" id="round">—</div>
+      </div>
+      <div class="card">
+        <div class="cardTitle">Gold</div>
+        <div class="big" id="gold">—</div>
+      </div>
+      <div class="card">
+        <div class="cardTitle">HP</div>
+        <div class="big" id="hp">—</div>
+      </div>
+      <div class="card">
+        <div class="cardTitle">XP</div>
+        <div class="big small" id="xp">—</div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="panelHead">
+        <div>
+          <div class="panelTitle">Current Shop</div>
+          <div class="panelSub">If this stays empty, GEP isn’t delivering store.shop_pieces in your mode.</div>
+        </div>
+        <button class="btn" id="btnTest">Render Test Shop</button>
+      </div>
+
+      <div id="shop" class="shop"></div>
+      <div class="hint" id="hint"></div>
+    </section>
+  </div>
+
+  <script src="./desktop.js"></script>
+</body>
+</html>
